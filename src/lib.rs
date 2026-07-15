@@ -154,7 +154,7 @@ fn match_ones(digit: u32, is_special_three: bool) -> &'static str {
 fn bakaify_str(s: &str) -> Result<String, NabeatsuError> {
     // 境界チェック: 4桁ごとのブロック数が LARGE_UNITS の上限を超えないか
     let len = s.len();
-    let num_blocks = (len + 3) / 4;
+    let num_blocks = len.div_ceil(4);
     
     if num_blocks > LARGE_UNITS.len() {
         return Err(NabeatsuError::OutOfRange);
