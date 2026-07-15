@@ -1,14 +1,12 @@
 [package]
-name = "nabeatsu_hanbetsu"
+name = "nabeatsu-hanbetsu"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 license = "MIT"
 description = "入力された整数に対し、世界のナベアツのルールを適用してアホにするライブラリ"
-repository = "https://github.com/yuma0120/nabeatsu_hanbetsu"
+repository = "https://github.com/yuma0120/nabeatsu-hanbetsu"
 readme = "README.md"
 
 [dependencies]
 num-bigint = "0.4"
 num-traits = "0.2"
-
-[dev-dependencies]
